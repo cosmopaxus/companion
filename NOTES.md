@@ -1,3 +1,13 @@
+# Build mx0px8mp · 5.0.2 · alpha · the walkthrough screens Cosmo decided, from chat 28 (Nov 28, 2026, ~10:22 AM PT)
+
+- Source: branch `claude/layer2-calendar` `3fc6ff9` = `fbf1131` + five commits (tests after it only: `ad21c9f`). Build `mx0px8mp`. Same source as the lab build `mx0pwgt1`.
+- The new-member walkthrough on her real screens (Cosmo's picks, tutorial decisions Pages 3 to 15, build 28 decisions): Today's top line offers "A quick walk through" (Start · Skip for now) after the arrival questions, for everyone; each stop dims the screen, rings the real thing and shows his line. Her own order: rhythm and dose box only for 21+ with dosing on; with dosing off, Today rings the Calendar tab, then the Calendar's This week; the Hall stops only for Be Well members. Hands-on stops let her real tap through; the tour steps aside and picks up by itself. Leaving mid-tour: Today offers "Your walk through ›" with "Not now". "Walk through again" in Settings › Help is look only. The dose stop carries his "Your dose log" card (four lines).
+- Progress: a small green "Loop closed" dot before "days counted"; in the tour the number counts up.
+- What's new 5.0.2 (his three lines): A quick walk through · Loop closed on Progress · Small fixes. No dosing line. No form changed.
+- Data: storage `companion.v2`, schema 4 unchanged. The only thing written is the walkthrough's mark `journey.guide.walk` (his yes Nov 27, 8:02 PM PT), in the shape `mwzynk8l` already reads and merges. The Equilibrium App bot agreed no new guard raise is needed.
+- Tests: unit 1,501 passed + 3 skipped; tsc clean; lint at baseline (2 errors, 12 warnings). Whole browser suite on a no-database lab build: 535 passed, 420 skipped, 3 failed (2 = the What's new test pinned to 5.0.1, fixed and green; 1 = pathRelease:56 desktop focus, 4/4 alone, unconfirmed). `e2e/walkthrough28.spec.ts` (34) + `e2e/updates.spec.ts` on this exact live package: 50 passed, 2 skipped (lab-only); on the exact lab package: 52 passed. Served locally, outside hosts blocked.
+- Rollback: the files of `31fd237` (mwzynk8l), keep NOTES.md. Lab: the files of `66b03b5` (mwzymqvr), keep README.md.
+
 # Build mwzynk8l · 5.0.1 · alpha · the rhythm list Cosmo decided on Nov 22, from chat 25 (Nov 27, 2026, ~9:25 PM PT)
 
 - Source: branch `claude/layer2-calendar` `fbf1131` = `4372543` + five commits. Build `mwzynk8l`. Same source as the lab build `mwzymqvr`. The version stays 5.0.1 and there is no new What's new line.
