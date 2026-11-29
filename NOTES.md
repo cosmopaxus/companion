@@ -1,3 +1,15 @@
+# Build mx22ke81 · 5.0.3 · alpha · Compass batch 3, "Your readings, unfolded", from chat 31 (Nov 29, 2026, ~9:10 AM PT)
+
+- Source: branch `claude/layer2-calendar` `a2c02c1` (`9a4cd9f` `21599b4` `a2c02c1` on `409907d`). Build `mx22ke81`. Same source as the lab build `mx22jpib`.
+- Your readings unfolds in place on Progress (his lock, progress map Page 16; his go Nov 28, 7:05 PM PT): range chips D · W · M · 3M · 6M, the "Where you started" switch (off; her first 7 nights averaged, shown once that week is in: his Nov 29 tap), How you felt (Fire, Air, Water, Body ease, Body connection), What shaped your day (Sleep, Stress, Demands, Support), What you did (Practice · goals, Dose days 21+ only, no amounts). Skipped nights hold flat and dim. A sideways drag or a tap picks a night and shows its numbers; a vertical swipe scrolls.
+- Earth's body readings start Nov 24, 2026: never drawn before it, never as 0 (also on the folded card).
+- The graph icon on the Compass page and the quiet line open Progress with Your readings unfolded. The "Your evenings" page is gone.
+- Then vs now: no hint lines, no second Open button (its head opens the page).
+- Walkthrough stop 6: the count line no longer ticks up (his Nov 29 tap); the ring stays on the Compass card.
+- No new What's new line (one note when all four batches ship). Data: storage `companion.v2`, schema 4 unchanged; nothing new is saved; no guard raise.
+- Tests: unit 1,565 passed + 3 skipped; tsc clean; lint at baseline (2 errors, 12 warnings). Whole browser suite on a no-database lab build of `21599b4`: 616 passed, 421 skipped, 1 failed (evenings E2 phone: a mouse drag on a touch phone; the test now drags with a finger, 32/32 on `a2c02c1`). Changed screens' tests on this exact live package: 157 passed, 38 skipped, 11 failed in settingsTrim and release45 only (lab-only parts, failing the same way before); on the exact lab package: 170 passed, 36 skipped. Served locally, outside hosts blocked.
+- Rollback: the files of `c5193f3` (mx17li1z), keep NOTES.md. Lab: the files of `53707cf` (mx17kn4n), keep README.md.
+
 # Build mx17li1z · 5.0.3 · alpha · Compass batch 2, "Progress, folded", from chat 30 (Nov 28, 2026, ~6:45 PM PT)
 
 - Source: branch `claude/layer2-calendar` `409907d` (`8f62fad` `70c67a2` `409907d` on `415021f`). Build `mx17li1z`. Same source as the lab build `mx17kn4n`.
