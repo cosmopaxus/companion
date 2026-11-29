@@ -1,3 +1,13 @@
+# Build mx17li1z · 5.0.3 · alpha · Compass batch 2, "Progress, folded", from chat 30 (Nov 28, 2026, ~6:45 PM PT)
+
+- Source: branch `claude/layer2-calendar` `409907d` (`8f62fad` `70c67a2` `409907d` on `415021f`). Build `mx17li1z`. Same source as the lab build `mx17kn4n`.
+- Progress as her map, folded, in Cosmo's locked order (progress map Page 16; his go Nov 28, 5:12 PM PT): count line → Compass card (the dial, "Pointing to …", the quiet line of four marks, no numbers) → Your readings · month (Fire, Air, Water, and Earth's two body answers apart) → Then vs now card → Goals row as it is → one quiet strip (Wins · Garden · Light) → Hall of Spirit row last. The quiet line also sits under the dial on the Compass page. Until batch 3, Your readings and the quiet line open the "Your evenings" page.
+- Walkthrough stop 6 rings the Compass card: "What you log adds up here. Your Compass wakes after 3 check-ins." The Loop closed dot stays on the count line.
+- Links from Today (Top 3 goals, the garden) scroll what they open into view.
+- No new What's new line (his 5:48 PM PT pick: one note when all four batches ship). Data: storage `companion.v2`, schema 4 unchanged; nothing new is saved; no guard raise.
+- Tests: unit 1,559 passed + 3 skipped; tsc clean; lint at baseline (2 errors, 12 warnings). Whole browser suite on a no-database lab build of `70c67a2`: 587 passed, 420 skipped, 5 failed (4 = two old-layout tests, fixed in `409907d`, green; 1 = bugpass5:191 phone under load, green alone). Changed screens' tests on this exact live package: 144 passed, 25 skipped, 11 failed in settingsTrim and release45 only, which fail the same way on `2d89c48` (lab-only parts); on the exact lab package: 159 passed, 21 skipped. Served locally, outside hosts blocked.
+- Rollback: the files of `2d89c48` (mx13t8qp), keep NOTES.md. Lab: the files of `eb45097` (mx13sjlp), keep README.md.
+
 # Build mx13t8qp · 5.0.3 · alpha · Compass batch 1, "the dial's truth", from chat 29 (Nov 28, 2026, ~4:37 PM PT)
 
 - Source: branch `claude/layer2-calendar` `415021f` (batch 1 from chat 26: `76572b0` `22a5c61` `fa310e4` `ad93675` `1a627a7`; chat 29: `f699054` `5422f82` `f2539d4` `0e29adb` `a7dc89a` `415021f`). Build `mx13t8qp`. Same source as the lab build `mx13sjlp`.
