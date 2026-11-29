@@ -1,3 +1,13 @@
+# Build mx27zscq · 5.0.4 · alpha · Compass batch 4, "the reading guide", from chat 32 (Nov 29, 2026, ~11:50 AM PT)
+
+- Source: branch `claude/layer2-calendar` `c80f8dc` (`e59747e` `c80f8dc` on `a2c02c1`). Build `mx27zscq`. Same source as the lab build `mx27za43`.
+- The Compass reading guide (his lock, Nov 27, 2026, 12:22 PM PT; his go Nov 29, 11:48 AM PT): the first time she opens the Compass page with her Compass awake, a glass card opens once by itself under her own dial; six steps in his order with his locked words; Done · Keep going after the fourth; it ends on the labeled dial (plain dots on the real dial, a tap shows that part's line, "On the Compass page, tap the dial to see your past weeks."). "How to read it" sits under "How the needle decides" and opens the labeled dial any time. No dose line or dot under 21 or with dosing off.
+- Data: the guide writes `journey.guide.compassGuide` ({ at }) once, the first time it opens by itself (his OK Nov 28, 12:39 PM PT; builds since mx13t8qp read, keep and merge it). Storage `companion.v2`, schema 4 unchanged.
+- What's new 5.0.4 (his pick A, Nov 29, 9:32 AM PT): one note for Compass batches 2 to 4: Progress is your map · Your readings, night by night · Reading your Compass · Small fixes. No dose line.
+- Small fixes: Dose days dots on Your readings shrink at 3M and 6M so they never run together.
+- Tests: unit 1,576 passed + 3 skipped; tsc clean; lint at baseline (2 errors, 12 warnings). Whole browser suite on a no-database lab build of the same files: 639 passed, 421 skipped, 2 failed under load (readingsUnfolded31:122 phone, pathRelease:56 desktop; both green alone). Changed screens' tests on this exact live package: 191 passed, 36 skipped, 11 failed in settingsTrim and release45 only (lab-only parts, same as before); on the exact lab package: 204 passed, 34 skipped. Served locally, outside hosts blocked.
+- Rollback: the files of `18f6c8e` (mx22ke81), keep NOTES.md. Lab: the files of `c16fc42` (mx22jpib), keep README.md.
+
 # Build mx22ke81 · 5.0.3 · alpha · Compass batch 3, "Your readings, unfolded", from chat 31 (Nov 29, 2026, ~9:10 AM PT)
 
 - Source: branch `claude/layer2-calendar` `a2c02c1` (`9a4cd9f` `21599b4` `a2c02c1` on `409907d`). Build `mx22ke81`. Same source as the lab build `mx22jpib`.
