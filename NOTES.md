@@ -1,3 +1,11 @@
+# Build mx2dyt2h · 5.0.4 · alpha · the walkthrough is required once (Nov 29, 2026, ~2:20 PM PT)
+
+- Source: branch `claude/layer2-calendar` `c692c6b` (on `019bee3`). Build `mx2dyt2h`. Same source as the lab build `mx2dy23u`.
+- The walkthrough is required once for everyone (Cosmo, Nov 29, 2026, 12:54 PM PT, typed; ship go 2:01 PM PT): it opens by itself once nothing is on top, ahead of every Today top line (it used to wait last in line, so old members never saw it); no Skip, Skip for now or Not now on the first run; leaving mid-tour carries on by itself; a skipped mark from an older build counts as not done. Replay keeps Skip. "Need support?" stays lit over the dim, on the app's own Support button.
+- No new What's new line (release stays 5.0.4). Data: storage `companion.v2`, schema 4 unchanged; no new field (journey.guide.walk as before; walkTo now moves on from skipped).
+- Tests: unit 1,578 passed + 3 skipped; tsc clean; lint at baseline. Whole browser suite on the lab build: 646 passed, 421 skipped, 3 failed under load (all green at normal load; labqaNov16 cleared cookies, fixed in the test). Walkthrough browser tests on this exact live package: 42 of 42 (phone + desktop, Night + Day). Served locally, outside hosts blocked.
+- Rollback: the files of `e2a73a9` (mx2a8z3k), keep NOTES.md. Lab: the files of `d2115f3` (mx2a8grz), keep README.md.
+
 # Build mx2a8z3k · 5.0.4 · alpha · Earth in his green on the Compass, from chat 32 (Nov 29, 2026, ~12:36 PM PT)
 
 - Source: branch `claude/layer2-calendar` `019bee3` (on `c80f8dc`). Build `mx2a8z3k`. Same source as the lab build `mx2a8grz`.
