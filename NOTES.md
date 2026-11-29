@@ -1,3 +1,12 @@
+# Build mx2f6awm · 5.0.4 · alpha · the rhythm list: Decide later, and the first two weeks in the Calendar's look (Nov 29, 2026, ~2:46 PM PT)
+
+- Source: branch `claude/layer2-calendar` `855387f` (on `c692c6b`). Build `mx2f6awm`. Same source as the lab build `mx2f5l4g`.
+- Cosmo, Nov 29, 2026, 2:26 PM PT ("A and A"; ship go 2:44 PM PT): "Decide later" on the rhythm list (back without picking; clears the old still-to-choose note); the rhythm list no longer opens by itself (the walkthrough teaches it; the Calendar keeps "No rhythm yet ›"); "Your first two weeks" (and the other rhythm strips) use the Calendar's own day boxes (gold edge = activation day).
+- Also fixes the lab build: the lab mx2dy23u had its test-database settings under the live names (sign-in and sync off on the lab only); lab mx2f5l4g reads them correctly. Live was not affected.
+- No new What's new line (release stays 5.0.4). Data: storage `companion.v2`, schema 4 unchanged; nothing new saved.
+- Tests: unit 1,578 passed + 3 skipped; tsc clean; lint at baseline. Rhythm, calendar and walkthrough browser specs (acceptance, bugpass3, doseLog, rhythmList25, sessionPause, settingsTrim, walkthrough28): 113 passed, 81 skipped, 0 failed. Served locally, outside hosts blocked.
+- Rollback: the files of `88fd81b` (mx2dyt2h), keep NOTES.md. Lab: the files of `ead5221` (mx2dy23u), keep README.md (sync off there).
+
 # Build mx2dyt2h · 5.0.4 · alpha · the walkthrough is required once (Nov 29, 2026, ~2:20 PM PT)
 
 - Source: branch `claude/layer2-calendar` `c692c6b` (on `019bee3`). Build `mx2dyt2h`. Same source as the lab build `mx2dy23u`.
