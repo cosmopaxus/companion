@@ -1,3 +1,16 @@
+# Build mx13t8qp · 5.0.3 · alpha · Compass batch 1, "the dial's truth", from chat 29 (Nov 28, 2026, ~4:37 PM PT)
+
+- Source: branch `claude/layer2-calendar` `415021f` (batch 1 from chat 26: `76572b0` `22a5c61` `fa310e4` `ad93675` `1a627a7`; chat 29: `f699054` `5422f82` `f2539d4` `0e29adb` `a7dc89a` `415021f`). Build `mx13t8qp`. Same source as the lab build `mx13sjlp`.
+- The Compass is awake again, on its plain tile on Progress (Cosmo, Nov 28, 2:01 PM PT). Its new card is batch 2. Advanced, the Academy and the Path, the practice room and the Journal still rest.
+- Earth reads the average of Body ease and Body connection (`earthBlend-v1`, his build OK Nov 28, 12:08 PM PT; the Checker: CAUTION, OK to build, flags seen by Cosmo). Sleep, Stress, Demands and Support are shown and never steer. A night without both answers is left out, never counted as 0. Nothing new is saved for it; never sent to research.
+- The dial says "clarity" and "your body"; "How the needle decides" carries his locked sentence; the Journal › Compass line is out; Earth's cue words have no sleep words. The reported line has no "lowest" (his 4:09 PM PT tap, the Checker's flag 1).
+- Harmony is retired: its three screens and its Research tools door are closed for good; `journey.harmony` is untouched.
+- The Compass's practice card shows Begin only when its page opens (his 4:10 PM PT OK).
+- What's new 5.0.3 (his 4:08 PM PT tap): Your Compass is awake · Dose days on your Compass (members 21 and up only, his 4:03 PM PT pick) · Small fixes. No amounts. No form changed.
+- Data: storage `companion.v2`, schema 4 unchanged. New: this build can read, keep and merge `journey.guide.compassGuide` (his yes Nov 28, 12:39 PM PT); no screen writes it yet. Older copies drop it, so the old-copy guard is raised to this build on Cosmo's go, by the Equilibrium App bot.
+- Tests: unit 1,542 passed + 3 skipped; tsc clean; lint at baseline (2 errors, 12 warnings). Whole browser suite on a no-database lab build of `a7dc89a`: 565 passed, 420 skipped, 7 failed (6 = a test of chat 29's that read the card's title with its line, fixed in `415021f` and green; 1 = weekly:134 phone onboarding under load, 16/16 alone on this build and on the build before batch 1). Changed screens' tests (compassBatch1, updates, walkthrough28, livingCompass, checkinDoor, evenings) on this exact live package: 114 passed, 4 skipped (lab-only); on the exact lab package: 116 passed, 2 skipped. Served locally, outside hosts blocked.
+- Rollback: the files of `8badb39` (mx0px8mp), keep NOTES.md. Lab: the files of `ba9b82f` (mx0pwgt1), keep README.md.
+
 # Build mx0px8mp · 5.0.2 · alpha · the walkthrough screens Cosmo decided, from chat 28 (Nov 28, 2026, ~10:22 AM PT)
 
 - Source: branch `claude/layer2-calendar` `3fc6ff9` = `fbf1131` + five commits (tests after it only: `ad21c9f`). Build `mx0px8mp`. Same source as the lab build `mx0pwgt1`.
