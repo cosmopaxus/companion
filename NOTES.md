@@ -1,3 +1,11 @@
+# Build mx2a8z3k · 5.0.4 · alpha · Earth in his green on the Compass, from chat 32 (Nov 29, 2026, ~12:36 PM PT)
+
+- Source: branch `claude/layer2-calendar` `019bee3` (on `c80f8dc`). Build `mx2a8z3k`. Same source as the lab build `mx2a8grz`.
+- Earth on the Compass dial is his green (his pick Nov 23-24, 2026: #1E3A26 · #6FA376 · #D9F2CF; his ask and go Nov 29, 11:56 AM and 12:35 PM PT): steps, needle, numbers and name; Night = his three shades, Day one step deeper. The one element palette elsewhere (halls, practice icons) and the locked art are not touched.
+- No new What's new line (release stays 5.0.4). Data: storage `companion.v2`, schema 4 unchanged; nothing new saved.
+- Tests: unit 1,577 passed + 3 skipped; tsc clean; lint at baseline. Whole browser suite on a no-database lab build of the same source: 641 passed, 421 skipped, 0 failed. Changed screens' tests on this exact live package: 133 passed, 34 skipped, 11 failed in settingsTrim and release45 only (lab-only parts); on the exact lab package: 144 passed, 34 skipped. Served locally, outside hosts blocked.
+- Rollback: the files of `890f42b` (mx27zscq), keep NOTES.md. Lab: the files of `adc6f20` (mx27za43), keep README.md.
+
 # Build mx27zscq · 5.0.4 · alpha · Compass batch 4, "the reading guide", from chat 32 (Nov 29, 2026, ~11:50 AM PT)
 
 - Source: branch `claude/layer2-calendar` `c80f8dc` (`e59747e` `c80f8dc` on `a2c02c1`). Build `mx27zscq`. Same source as the lab build `mx27za43`.
