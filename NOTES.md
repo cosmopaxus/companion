@@ -1,3 +1,13 @@
+# Equilibrium · build 36b · + Another practice (Nov 29, 2026)
+
+- Source `claude/layer2-calendar` `3672364` (on `0998984`). Build stamp `mx2oxl8n` (live); lab `mx2owxuw`. Release stays 5.0.4.
+- Cosmo's tap, 7:02 PM PT: "More practices: A, + Another practice under the done lines"; live-first (his 6:36 PM PT words).
+- She can practice as many times as she wants: the folded card keeps + Another practice, which opens Begin, Start my own and I already practiced again. No new data.
+- Tests: unit 1,596 + 3 skipped; startOwn36 (12, incl. a timer running out saves once), p4, walkthrough28, audit34, checkinHub pass, phone + desktop, Night + Day.
+- Rollback: the files of `f70554d` (mx2o4taa), keep NOTES.md.
+
+---
+
 # Equilibrium · build 36 · audit fixes, part 3 (Nov 29, 2026)
 
 - Source `claude/layer2-calendar` `0998984` (on `529dca0`). Build stamp `mx2o4taa` (live); lab `mx2o443f`. Release stays 5.0.4.
