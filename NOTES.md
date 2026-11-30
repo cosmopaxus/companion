@@ -1,3 +1,12 @@
+# Build mx2ig675 · 5.0.4 · alpha · build 34, audit fixes (Nov 29, 2026, ~4:50 PM PT)
+
+- Source: branch `claude/layer2-calendar` `1f2e5e5` (on `855387f`). Build `mx2ig675`. Same source as the lab build `mx2ifeb5`.
+- Cosmo's ship go (typed Nov 29, 2026, 4:45 PM PT): "go: ship build 34 to the test app and live". Audit 27 items he marked "fix now" (1:28 PM PT) and his Nov 29 add-ons:
+  words (first open, the weekly shown once on Today, "Joining takes 3-5 minutes", the rhythm list hint off, resting parts no longer named, the old Dose log line); every on-screen "protocol" reads "rhythm" and in-app "ǝvōke" reads "Evoke" (his 2:55 PM PT pick; his Evoke card line kept); goals rest (data kept); the top bar shows the mark alone, a little bigger, and the Be Well logo for members (opens her card); Hide names in Settings (a device-only switch); a removed rhythm stays removed across phones; the pill reads "Support" (his 3:59 PM PT words).
+- No new What's new line (release stays 5.0.4). Data: storage `companion.v2`, schema 4 unchanged; nothing new saved (Hide names is a device draft).
+- Tests: unit 1,590 passed + 3 skipped; tsc clean; lint at baseline. Whole browser suite on a no-database lab build: 644 passed, 422 skipped; its 20 failures (goals resting, tests updated; 2 load flakes) pass on rerun. On this exact live package: audit34 + walkthrough + logo, 79 passed. Served locally, outside hosts blocked.
+- Rollback: the files of `baf1a05` (mx2f6awm), keep NOTES.md. Lab: the files of `3c9a62f` (mx2f5l4g), keep README.md.
+
 # Build mx2f6awm · 5.0.4 · alpha · the rhythm list: Decide later, and the first two weeks in the Calendar's look (Nov 29, 2026, ~2:46 PM PT)
 
 - Source: branch `claude/layer2-calendar` `855387f` (on `c692c6b`). Build `mx2f6awm`. Same source as the lab build `mx2f5l4g`.
