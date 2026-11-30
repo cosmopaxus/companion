@@ -1,3 +1,13 @@
+# Equilibrium · build 35 · audit fixes, part 2 (Nov 29, 2026)
+
+- Source `claude/layer2-calendar` `529dca0` (on `1f2e5e5`). Build stamp `mx2mh64r` (live); lab `mx2mgmla`. Release stays 5.0.4.
+- Cosmo's go (typed, Nov 29, 2026, ~6:05 PM PT: "i think ship here").
+- R3: one picker for Today's card; the Compass leads once awake, a premade at random before it wakes (the same all day). Label "Suggested practice", "Practice" once done. Nothing new saved; no database touched.
+- Tests: unit 1,593 + 3 skipped; p4, compassBatch1, walkthrough28, audit34, checkinHub, pathRelease and shots pass, phone + desktop, Night + Day.
+- Rollback: the files of `ae3bf21` (mx2ig675), keep NOTES.md.
+
+---
+
 # Build mx2ig675 · 5.0.4 · alpha · build 34, audit fixes (Nov 29, 2026, ~4:50 PM PT)
 
 - Source: branch `claude/layer2-calendar` `1f2e5e5` (on `855387f`). Build `mx2ig675`. Same source as the lab build `mx2ifeb5`.
