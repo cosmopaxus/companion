@@ -1,3 +1,14 @@
+# Equilibrium · build 36 · audit fixes, part 3 (Nov 29, 2026)
+
+- Source `claude/layer2-calendar` `0998984` (on `529dca0`). Build stamp `mx2o4taa` (live); lab `mx2o443f`. Release stays 5.0.4.
+- Cosmo's go (typed, Nov 29, 2026, 6:36 PM PT: "alkeways push no test app wtf"; live-first, his Nov 25 rule).
+- Start my own › (his tap 6:29 PM PT: A, always on the card, under Begin): her own timer runs in Today's card; when it ends it saves name + minutes, the same note "I already practiced" keeps. Under a minute saves nothing. The name sits in the device-only session-run draft while it runs (his OK, 6:36 PM PT). schemaVersion 4 untouched; no database touched.
+- Walkthrough stop 5 (his tap C, 6:36 PM PT): "Begin a timer for ours, or start your own. Already did one? Tell it what and how long."
+- Tests: unit 1,596 + 3 skipped (startOwn36 new); startOwn36, p4, compassBatch1, walkthrough28, audit34, checkinHub, pathRelease pass, phone + desktop, Night + Day.
+- Rollback: the files of `d1bdeef` (mx2mh64r), keep NOTES.md.
+
+---
+
 # Equilibrium · build 35 · audit fixes, part 2 (Nov 29, 2026)
 
 - Source `claude/layer2-calendar` `529dca0` (on `1f2e5e5`). Build stamp `mx2mh64r` (live); lab `mx2mgmla`. Release stays 5.0.4.
