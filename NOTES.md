@@ -1,3 +1,13 @@
+# Equilibrium · build 41b · the old Dose log form is gone (Nov 30, 2026)
+
+- Source `claude/layer2-calendar` `9edd2e6` (PR 23, on `66138ed`). Build stamp `mx4cjzvg` (live); lab `mx4cjduj`. Release stays 5.0.4.
+- Cosmo's decision (Nov 30, ~10:39 PM PT): the dose entry opens the Details window; remove the old Dose log form everywhere. His tap A (10:57 PM PT): a tap on a logged dose opens the card first; Add details opens Details. His go (typed, 10:58 PM PT): "ship pr23!".
+- Deleted the old forms (LogSheet, the unused RhythmCard and its Note today form). The Details window's Notes lock is the privacy lock with its glass card. Nothing new saved; schemaVersion 4 untouched; guard unchanged (mx4bfdor).
+- Tests: unit 1,661 + 3 skipped; build41b (8) and build41 (4) shots pass, phone + desktop, Night + Day.
+- Rollback: the files of `ebd8ed9` (mx4bfdor), keep NOTES.md.
+
+---
+
 # Equilibrium · build 41 · dose card + Details window (Nov 30, 2026)
 
 - Source `claude/layer2-calendar` `66138ed` (PR 22, on `b9217ce`). Build stamp `mx4bfdor` (live); lab `mx4betu6`. Release stays 5.0.4.
