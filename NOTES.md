@@ -1,3 +1,15 @@
+# Equilibrium · build 41 · dose card + Details window (Nov 30, 2026)
+
+- Source `claude/layer2-calendar` `66138ed` (PR 22, on `b9217ce`). Build stamp `mx4bfdor` (live); lab `mx4betu6`. Release stays 5.0.4.
+- Cosmo's go (typed, Nov 30, 2026, 10:26 PM PT: "go: merge PR 22, publish lab and live, and raise the guard").
+- The dose card keeps Undo · Change time · + Add intention, with Add details › on its own line. Add details opens a calm Details window: Amount (mg · g · mL · units), Intention, Notes, an experience report link, Done. The old form no longer opens from Today, day pages or the check-in.
+- New saved field (his yes, 10:18 PM PT): one optional amount on each dose (`Dose.amount`). schemaVersion 4 untouched. Old-copy guard raised to this build.
+- An unlogged planned dose day reads "Skipped" from the next morning (screen only, nothing saved).
+- Tests: unit 1,655 + 3 skipped; build41 shots phone + desktop, Night + Day.
+- Rollback: the files of `49d3e94` (mx4a5ah5), keep NOTES.md. A rollback below the raised guard also needs the guard lowered.
+
+---
+
 # Equilibrium · build 36b · + Another practice (Nov 29, 2026)
 
 - Source `claude/layer2-calendar` `3672364` (on `0998984`). Build stamp `mx2oxl8n` (live); lab `mx2owxuw`. Release stays 5.0.4.
