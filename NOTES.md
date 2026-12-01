@@ -1,3 +1,15 @@
+# Equilibrium · build 42 · Compass one way in, one way out (Nov 30, 2026)
+
+- Source `claude/layer2-calendar` `97212a7` (PR 21, on `9edd2e6`). Build stamp `mx4crjoc` (live); lab `mx4cqq12`. Release stays 5.0.4 (one What's new line added there, draft words).
+- Cosmo's three settled picks (Decision Log, Nov 30, 8:33 / 8:40 / 8:43 PM PT). His go (typed, 11:02 PM PT): "we did 41 and 41B lets go".
+- Progress: a small live dial in a 72pt tile, "This week your needle leans toward {Element}." beside it; the whole row opens the Compass; no "Open Compass" words; the quiet line under it.
+- Full Compass: the big dial stays put (a tap does nothing); "See your past weeks ›" is the one way deeper, now also on the awake page. Graph icon unchanged (steps back to Progress with Your readings open).
+- Nothing new saved; schemaVersion 4 untouched; guard unchanged (mx4bfdor).
+- Tests: unit 1,661 + 3 skipped; compassOneWay42 16 pass, phone + desktop, Night + Day.
+- Rollback: the files of `7cbc8d9` (mx4cjzvg), keep NOTES.md.
+
+---
+
 # Equilibrium · build 41b · the old Dose log form is gone (Nov 30, 2026)
 
 - Source `claude/layer2-calendar` `9edd2e6` (PR 23, on `66138ed`). Build stamp `mx4cjzvg` (live); lab `mx4cjduj`. Release stays 5.0.4.
