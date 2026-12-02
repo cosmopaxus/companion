@@ -1,3 +1,14 @@
+# Equilibrium · build 45 · Your weekly check card (Dec 1, 2026)
+
+- Source `claude/layer2-calendar` `89ab16a` (PR 26, on `17111d1`). Build stamp `mx5rlvuk` (live); lab `mx5rmjs0`. Release stays 5.0.4 (one What's new line added there, draft words).
+- Cosmo's picks (tapped, Dec 1, 2026): 9:52 PM PT rename A · 9:55 PM PT Settings back A · 9:59 PM PT deep violet · 10:34 PM PT full page B. His go (typed, 10:47 PM PT): "go: ship build 45 to the test app and live".
+- Progress: "Then vs now" is "Your weekly check": deep violet border, chip "From your weekly check-in", every row out of 100, Calm holds her last monthly score, info buttons on the header, Calm, At ease and Brighter mood. Your readings gets "From your nights". The page it opens matches the card (no legend, no hint line). Settings' back says where she came from.
+- Nothing new saved; schemaVersion 4 untouched; guard unchanged (mx4bfdor).
+- Tests: unit 1,705 + 3 skipped; browser: build45 spec phone + desktop, Night + Day, and 105 passed across the specs that touch Progress and the page; settingsTrim "under 18" fails the same on 17111d1.
+- Rollback: the files of `b9119c0` (mx5pdc69), keep NOTES.md.
+
+---
+
 # Equilibrium · build 44 · after 43: leftovers (Dec 1, 2026)
 
 - Source `claude/layer2-calendar` `17111d1` (PR 25, on `e72ffc1`). Build stamp `mx5pdc69` (live); lab `mx5pcn24`. Release stays 5.0.4 (What's new words kept as drafted, his pick d).
