@@ -1,3 +1,14 @@
+# Equilibrium · build 43 · Dec 1 reports (Dec 1, 2026)
+
+- Source `claude/layer2-calendar` `e72ffc1` (PR 24, on `97212a7`). Build stamp `mx5na73s` (live); lab `mx5n9evu`. Release stays 5.0.4 (one What's new line added there, draft words).
+- Cosmo's go (typed, Dec 1, 2026, 8:33 PM PT): "go: ship build 43 to the test app and live". Picks: Drive `equilibrium-dec1-reports-decisions-v3.md` + `-part2.md`, and his chat 43 taps (8:32 PM PT).
+- Today: two rings (Practice, Check-in), no count, no tap. Light, gems and the garden rest everywhere a Simple member sees them (hide only, data kept). Progress: "{n} check-ins · {n} loops closed", "Last week in review" row, the insight card (Layer 1, worked out on screen, nothing stored), Your readings taller and shaded, Then vs now finds the starting point again + a 4-step bar. Walkthrough stop 6 rings the count line.
+- Nothing new saved; schemaVersion 4 untouched; guard unchanged (mx4bfdor).
+- Tests: unit 1,684 + 3 skipped; browser: no new failures vs 97212a7; build43 spec phone + desktop, Night + Day.
+- Rollback: the files of `1b09fcf` (mx4crjoc), keep NOTES.md.
+
+---
+
 # Equilibrium · build 42 · Compass one way in, one way out (Nov 30, 2026)
 
 - Source `claude/layer2-calendar` `97212a7` (PR 21, on `9edd2e6`). Build stamp `mx4crjoc` (live); lab `mx4cqq12`. Release stays 5.0.4 (one What's new line added there, draft words).
