@@ -1,3 +1,14 @@
+# Equilibrium · build 44 · after 43: leftovers (Dec 1, 2026)
+
+- Source `claude/layer2-calendar` `17111d1` (PR 25, on `e72ffc1`). Build stamp `mx5pdc69` (live); lab `mx5pcn24`. Release stays 5.0.4 (What's new words kept as drafted, his pick d).
+- Cosmo's picks (sent together, Dec 1, 2026, 9:14 PM PT) and go (typed, 9:30 PM PT): "go: ship build 44 to the test app and live".
+- Progress: early insight card titled "Finding your pattern"; Your readings sections (How you felt, What shaped your day, What you did) fold and unfold, titles bolder and a bit larger. Week in review tile reads "loops closed". Settings › Your data no longer lists gems while they rest. Research copy finds the starting point the same way Then vs now does.
+- Nothing new saved; schemaVersion 4 untouched; guard unchanged (mx4bfdor).
+- Tests: unit 1,691 + 3 skipped; browser full run 689 passed, no new failures vs 97212a7 (pathRelease flaky, passes alone); build44 spec phone + desktop, Night + Day.
+- Rollback: the files of `d622d17` (mx5na73s), keep NOTES.md.
+
+---
+
 # Equilibrium · build 43 · Dec 1 reports (Dec 1, 2026)
 
 - Source `claude/layer2-calendar` `e72ffc1` (PR 24, on `97212a7`). Build stamp `mx5na73s` (live); lab `mx5n9evu`. Release stays 5.0.4 (one What's new line added there, draft words).
