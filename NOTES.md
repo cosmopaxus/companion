@@ -1,3 +1,15 @@
+# Equilibrium · build 48 · sign-in on a new device (Dec 2, 2026)
+
+- Source `claude/layer2-calendar` `eee84eb` (PR #31 on `4cb4e4c`). Build stamp `mx6uubf4` (live); lab `mx6uttr2`. Release stays 5.0.4.
+- Cosmo's pick (sent, Dec 2, 2026, 4:48 PM PT): "A, a clear 'I already have an account · Sign in' button under Begin, and explain and fix the test app (A28)". His go (typed, 5:06 PM PT): "yes, merge PR 31 and ship 48 to the test app and live".
+- The welcome: "I already have an account · Sign in" right under Begin opens email sign-in (no birth step). The small "sign in with your email instead" line is gone.
+- The build now stops a lab build with its database under the live names (A28), and the mirror for live.
+- Nothing new saved; schemaVersion 4 untouched; no guard raise needed (guard mx6u9otw from 46).
+- Tests: unit 1,803 + 3 skipped; e2e build48 Night/Day × 320/390; bugpass6-account + build46b 10/10 (demo backend).
+- Rollback: the files of `538d63d` (mx6u9otw), keep NOTES.md.
+
+---
+
 # Equilibrium · builds 46a–46d · Dec 2 fixes, back-log and daily intention (Dec 2, 2026)
 
 - Source `claude/layer2-calendar` `4cb4e4c` (PRs #27, #28, #29, #30 on `89ab16a`). Build stamp `mx6u9otw` (live); lab `mx6u94ty`. Release stays 5.0.4.
