@@ -1,3 +1,16 @@
+# Equilibrium · build 47 · after 45: leftovers and checks (Dec 2, 2026)
+
+- Source `claude/layer2-calendar` `5b4b6d6` (PR #33 on `e92d0d7`, build 49 inside). Build stamp `mx73r5q8` (live); lab `mx73rygk`. Release stays 5.0.4.
+- Cosmo's go (typed, Dec 2, 2026, 9:15 PM PT): "go: merge PR 33 and ship 47 to the test app and live".
+- Weekly check-in: a soft support card on the Safety step ("Support is here any time. Call or text 988 in the US." + a sage "See support options") when this check-in's two mood answers add to 4 or more of 6; it steps aside after a Yes. No and Yes look the same, with more room between them. The well-being, mood/worry and sleep questions ask about the last two weeks, like the starting point.
+- Your weekly check: new info-card words; Calm shows "from <date>" for its held monthly score; What's new 5.0.4 line updated.
+- Calendar day page: her day intention (bold italic) above the dose-log intention.
+- Display only: nothing new saved; no data format, storage key or schemaVersion change; no guard raise needed.
+- Tests: unit 1,871 + 1 expected fail + 3 skipped; e2e build47 6/6 (phone, Night + Day) and weekly.
+- Rollback: the files of `ebd7174` (mx6ykyoe), keep NOTES.md.
+
+---
+
 # Equilibrium · build 49 · the same-browser overwrite fix (Dec 2, 2026)
 
 - Source `claude/layer2-calendar` `e92d0d7` (PR #32 on `eee84eb`). Build stamp `mx6ykyoe` (live); lab `mx6yln36`. Release stays 5.0.4.
