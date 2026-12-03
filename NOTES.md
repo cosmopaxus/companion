@@ -1,3 +1,15 @@
+# Equilibrium · builds 46a–46d · Dec 2 fixes, back-log and daily intention (Dec 2, 2026)
+
+- Source `claude/layer2-calendar` `4cb4e4c` (PRs #27, #28, #29, #30 on `89ab16a`). Build stamp `mx6u9otw` (live); lab `mx6u94ty`. Release stays 5.0.4.
+- Cosmo's go (sent, Dec 2, 2026, 4:48 PM PT): "Ship: A, go: ship 46a-46d to the test app and live together (live-first rule), guard raised on both". PR #30 merged on his typed yes, 4:33 PM PT.
+- In it: 46a words and small screens · 46b find-the-cause bugs (Back from Support, one Support control) · 46c dose card full width, optional macro mark (Details), report only from a planned session or macro dose, reflection days muted · 46d evening check-in back-log (today and 2 days back, "added Dec 3"), and a first-open-of-the-day intention at the top of Today.
+- New saved data (optional, schemaVersion 4 untouched): `Dose.macro` (46c) and the journey list `dayIntentions` (46d). Old-copy guard to be raised to this build on both databases (the Equilibrium App bot, on his go).
+- Tests: unit 1,799 + 3 skipped; e2e build46d 17/17 phone, 14/14 desktop; the bot's checks 1–5 on 46d passed 88/88 (phone and desktop, Night and Day).
+- Lab fix in the same ship: the test app is built with its database under the lab names again (A28: builds 43–45 had them under the live names, so the test app had no sign-in or sync).
+- Rollback: the files of `5a62bc5` (mx5rlvuk), keep NOTES.md.
+
+---
+
 # Equilibrium · build 45 · Your weekly check card (Dec 1, 2026)
 
 - Source `claude/layer2-calendar` `89ab16a` (PR 26, on `17111d1`). Build stamp `mx5rlvuk` (live); lab `mx5rmjs0`. Release stays 5.0.4 (one What's new line added there, draft words).
