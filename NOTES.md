@@ -1,3 +1,15 @@
+# Equilibrium · build 49 · the same-browser overwrite fix (Dec 2, 2026)
+
+- Source `claude/layer2-calendar` `e92d0d7` (PR #32 on `eee84eb`). Build stamp `mx6ykyoe` (live); lab `mx6yln36`. Release stays 5.0.4.
+- Cosmo's pick (tapped, Dec 2, 2026, 11:38 AM PT): "A, merge 46b after checks, then fix the save path in its own build (test first)". His go (typed, 6:31 PM PT): "yes, merge PR 32 and ship 49 to the test app and live, raise the guard on both".
+- Two tabs in one browser no longer wipe each other's saves: before a save, a tab takes in what another tab saved on this device (merge by id; never an erased, unreadable or different journey; nothing new means no merge). Restore and Undo last restore still replace on this device.
+- After a sync, the journey is saved to the device before the sync record; if that save fails, no record is stored. Sync engine unchanged.
+- No data format, storage key or schemaVersion change. Old-copy guard to be raised to this build on both databases (the Equilibrium App bot, on his go), so open pre-49 copies stop saving.
+- Tests: unit 1,860 + 1 expected fail + 3 skipped; e2e build49 (two tabs: fails on eee84eb, passes here; last save before a reload) phone + desktop; full phone e2e = the same 17 known failures as eee84eb; demo backend = the same 4 as eee84eb.
+- Rollback: the files of `ac0e6e4` (mx6uubf4), keep NOTES.md.
+
+---
+
 # Equilibrium · build 48 · sign-in on a new device (Dec 2, 2026)
 
 - Source `claude/layer2-calendar` `eee84eb` (PR #31 on `4cb4e4c`). Build stamp `mx6uubf4` (live); lab `mx6uttr2`. Release stays 5.0.4.
