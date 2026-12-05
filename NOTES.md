@@ -1,3 +1,17 @@
+# Equilibrium · build 54 · Your key, slice 1 (Dec 5, 2026)
+
+- Source `claude/layer2-calendar` `619d60f` (PR #34 on `5b4b6d6`; tree matches the tested head `48864e9`). Build stamp `mxaq9h7v` (live); lab `mxaq8wvk`. Release stays 5.0.4.
+- Cosmo's go (typed, Dec 5, 2026, 10:08 AM PT): "go: merge PR 34 and ship 54 to the test app and live, guard raised for keyStop".
+- Today: a "Your key" square beside the Evening check-in (96 px, 76 px under 360 wide); the tile row stays 52 px.
+- Your key: the ring and 12 week dots, her key with her own teeth from what she logs (Start my own, I already practiced, Begin), a tap on a tooth reads its line, the dose bit (21+ with dosing on only, counts only), Personal Key and Pattern Map rows, Practice days, Key insight.
+- Progress: a small key icon beside the practice sentence (a sibling button, not inside the card); the picker folds suggestions into "More ideas" once she has her own.
+- Walkthrough: a key stop right after the check-in stop; members who finished before it get a one-time look.
+- One new saved mark, `guide.keyStop { at }` (Cosmo's OK Dec 4, 7:03 PM PT; the bot read the field): earliest wins on merge. No new storage key, schemaVersion stays 4. Old-copy guard raised to this build on both databases (the Equilibrium App bot, on his go).
+- Tests: unit 1,904 + 1 expected fail + 3 skipped; e2e six suites + build55 123 passed, 1 skipped.
+- Rollback: the files of `c14c901` (mx73r5q8), keep NOTES.md; guard back to `mx6ykyoe`.
+
+---
+
 # Equilibrium · build 47 · after 45: leftovers and checks (Dec 2, 2026)
 
 - Source `claude/layer2-calendar` `5b4b6d6` (PR #33 on `e92d0d7`, build 49 inside). Build stamp `mx73r5q8` (live); lab `mx73rygk`. Release stays 5.0.4.
