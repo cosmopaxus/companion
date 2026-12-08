@@ -1,5 +1,9 @@
 # Equilibrium · build 54 · Your key, slice 1 (Dec 5, 2026)
 
+## Ship 58 part 1 · Dec 7, 2026, ~9:00 PM PT · live mxe8bvfu
+On Cosmo's typed go, 8:57 PM PT: "go: merge PR 35 and ship 58 part 1 to the test app and live". Source equilibrium-source 5701839 (PR #35). Your key teeth keep their own place and are bigger; the forgot line on Today and its door on last week's days (Monday to Wednesday); "Still watching your weeks. {n} counted so far." Nothing new is saved; schemaVersion 4; no guard raise. Release 5.0.4. Rollback: the files of 3b50119 (keep NOTES.md).
+
+
 - Source `claude/layer2-calendar` `619d60f` (PR #34 on `5b4b6d6`; tree matches the tested head `48864e9`). Build stamp `mxaq9h7v` (live); lab `mxaq8wvk`. Release stays 5.0.4.
 - Cosmo's go (typed, Dec 5, 2026, 10:08 AM PT): "go: merge PR 34 and ship 54 to the test app and live, guard raised for keyStop".
 - Today: a "Your key" square beside the Evening check-in (96 px, 76 px under 360 wide); the tile row stays 52 px.
