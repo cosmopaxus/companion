@@ -1,5 +1,8 @@
 # Equilibrium · build 54 · Your key, slice 1 (Dec 5, 2026)
 
+## Ship 63 · Dec 9, 2026, ~4:35 PM PT · live mxgt0qvp · release 5.0.6
+On Cosmo's tapped go, 4:08 PM PT: "go: merge PR 39 and ship Your key's Personal Key and Pattern Map to the test app and live" (Release: 5.0.6; What's new: B; Grok tests: merge PR 38 with this ship). Source equilibrium-source f02ed7e (PR #39 → 06e5ac8, PR #38 → f02ed7e). Your key: the Personal Key (week-ring dials, a solid this-week mark, gold dials name their locks) and the Pattern Map (words on top, the merged look, four lock rows, tap a tooth or a lock, a "less" pattern glows with a dot); no dashes left; What's new 5.0.6 (one line). Nothing new is saved; schemaVersion 4; no guard raise. Test app mxgt0a1s. Rollback: the files of 2273903 (keep NOTES.md).
+
 ## Ship 59 · Dec 8, 2026, ~9:45 PM PT · live mxfouklm · release 5.0.5
 On Cosmo's tapped go, 9:27 PM PT: "go: merge PR 36 and ship 5.0.5 (Your key colors) to the test app and live". Source equilibrium-source 4f35e36 (PR #36). Your key teeth turn blue, brass, gold (luck test, one rule for the key and the Progress card); a slipping gold drains; waiting, smaller, lower and resting lines with one hedge; the Pattern Map row once her first pattern lands; "Add last week's practice ›"; a practice added to a past day shows "added Dec 8" on that day's page; What's new 5.0.5 (one line). Nothing new is saved; schemaVersion 4; no guard raise (the bot's read). Test app mxfou0e5. Rollback: the files of 21916c8 (keep NOTES.md).
 
