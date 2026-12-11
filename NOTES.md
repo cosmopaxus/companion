@@ -1,5 +1,8 @@
 # Equilibrium · build 54 · Your key, slice 1 (Dec 5, 2026)
 
+## Ship 76 · push B2 · Dec 11, 2026, ~10:05 AM PT · live mxjak3qd · release stays 5.1.0
+On Cosmo's tapped go, 10:01 AM PT: "go: ship push B2 (field border and card tap) to the test app and live together". The Equilibrium App bot passed 75f0488 (~10:00 AM PT). Source equilibrium-source claude/today-detail-76 75f0488. The day intention's typing field gets the lock picture's bright edge and dark ring (his 9:43 AM PT note); a tap on the "Set an intention" question or anywhere on its card opens typing, the same as Set; Not now keeps its own word (his 9:51 AM PT note). Nothing new is saved; schemaVersion 4; no guard raise. Test app mxjajdku. Rollback: the files of 1c05fbe (keep NOTES.md).
+
 ## Ship 76 · push B · Dec 11, 2026, ~9:50 AM PT · live mxj9xjgp · release stays 5.1.0
 On Cosmo's tapped go, 9:36 AM PT: "go: ship push B (the lock card) to the test app and live together, after the bot passes", with his note: "The text typing field needs to be lighting like on the left image so it's more clearly a space that is to be filled". The Equilibrium App bot passed 6176375 (~9:48 AM PT). Source equilibrium-source claude/today-detail-76 6176375. The small privacy lock on the day intention while she types opens a blue glass card, "Where this goes", with live's own line (picks 80, 92); the typing field is lit like the lock's own box. The lock on the dose card's "Add intention" comes with the stone sheet. Nothing new is saved; schemaVersion 4; no guard raise. Test app mxj9wsmd. Rollback: the files of 4370eb7 (keep NOTES.md).
 
