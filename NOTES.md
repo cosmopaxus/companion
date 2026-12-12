@@ -1,5 +1,8 @@
 # Equilibrium · build 54 · Your key, slice 1 (Dec 5, 2026)
 
+## Ship 77 · push C · Dec 11, 2026, ~7:15 PM PT · live mxju6nvq · release stays 5.1.0
+On Cosmo's tapped go, 7:08 PM PT: "go: ship push C (the stone sheet + arrow Save) to the test app and live together" (Match: looks right; Typing spot: A, 13m line + Save). The Equilibrium App bot passed b711224 in both looks (~7:00 PM PT). Source equilibrium-source claude/today-detail-76 b711224 (with the arrow Save 69a03ab). The pencil on Today's open dose card opens the 13m stone sheet: "Logged · 8:10 am", Add/Change intention, Add details › (live's Details window); the intention step is one line + Save with the small lock on its title, opening "Where this goes" (picks 35, 93, 80, 92). The day intention saves with a round arrow at the end of its field (pick 129). With no rhythm the rest face title is the single "Logged · 8:10 am". Nothing new is saved; schemaVersion 4; no guard raise; no What's new line (the bot's read). Test app mxju65d3. Rollback: the files of 9f6d879 (keep NOTES.md).
+
 ## Ship 76 · push B2 · Dec 11, 2026, ~10:05 AM PT · live mxjak3qd · release stays 5.1.0
 On Cosmo's tapped go, 10:01 AM PT: "go: ship push B2 (field border and card tap) to the test app and live together". The Equilibrium App bot passed 75f0488 (~10:00 AM PT). Source equilibrium-source claude/today-detail-76 75f0488. The day intention's typing field gets the lock picture's bright edge and dark ring (his 9:43 AM PT note); a tap on the "Set an intention" question or anywhere on its card opens typing, the same as Set; Not now keeps its own word (his 9:51 AM PT note). Nothing new is saved; schemaVersion 4; no guard raise. Test app mxjajdku. Rollback: the files of 1c05fbe (keep NOTES.md).
 
